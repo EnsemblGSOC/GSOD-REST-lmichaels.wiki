@@ -153,7 +153,13 @@ Your results should look something like this:
 
 ```
 
+**Do this in cURL**
 
+To be provided
+
+**Do this in Python**
+
+To be provided
 
 
 ## How URLs are structured
