@@ -40,7 +40,7 @@ That means that everything is working properly.
 
 **Do a simple lookup:**
 
-Find the species and database for a single identifier, for example, gene, transcript, protein.
+Find the species and database for a single identifier, for example, gene, transcript, or protein.
 
 The syntax for this is:
 
