@@ -2,6 +2,8 @@
 
 [Introduction](#introduction)
 
+[Authentication](#authentication)
+
 [A quick example](#a-quick-example)
 
 [How URLs are structured](#how-urls-are-structured)
@@ -15,16 +17,25 @@
 
 The Ensembl REST API provides language agnostic programmatic access to genomic data on the Ensembl database.
 
-**Need help on this part**  -->
+This API lets you:
 
-In practical terms, this API lets you:
+* Access Ensembl's gene, variation, comparative genomics and regulation data using a programming language of your choice.
 
-* Do X. This includes doing sub-tasks a, b, and c.
+* Analyse variation data through the Linkage Disequilibrium (LD), Transcript Haplotypes and Variant Effect Predictor (VEP) endpoints.
 
-* Do Y. This includes doing sub-tasks such as d, e, and f.
+The Ensembl REST API offers a stable service that is versioned with archives. It is read only, limited by network latency and does not cover our complete database.
 
-* and so on.
+**About REST APIs**. [REST APIs](https://technologyadvice.com/blog/information-technology/how-to-use-an-api/) use the HTTP protocol to perform request-and-response interactions between clients and servers (for example, your computer requests a resource, and an API server responds to the request). The client making the request for the resource and the API server providing the response can use any programming language or platform — it doesn’t matter because the message request and response are made through a common HTTP web protocol.
 
+REST APIs focus on resources (that is, things, rather than actions) and ways to access the resources. Resources are typically different types of information. You access the resources through URLs (Uniform Resource Locators), just like going to a URL in your browser retrieves an information resource. The URLs are accompanied by a method that specifies how you want to interact with the resource.
+
+Common methods include GET (read), POST (create), PUT (update), and DELETE (remove).
+
+**Additional functionality in the Perl API**. Note that, while robust, the Ensembl REST API provides a subset of the functionality that is present in the [Ensembl Perl API](https://www.ensembl.org/info/docs/api/index.html).
+
+## Authentication
+
+The Ensembl REST API does not require authentication.
 
 ## A quick example
 
