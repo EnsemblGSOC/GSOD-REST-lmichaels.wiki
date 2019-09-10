@@ -164,7 +164,11 @@ Your results should look something like this:
 
 **Do this in cURL**
 
-`$ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1' -H 'Content-type:application/json' | json_pp`
+```
+
+$ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1' -H 'Content-type:application/json' | json_pp
+
+```
 
 **Do this in Python3**
 
@@ -185,6 +189,8 @@ decoded = r.json()
 print(repr(decoded))
 
 ```
+
+**Additional endpoints**. Here is the [complete reference listing for all the Ensembl REST API endpoints](https://rest.ensembl.org/).
 
 
 ## How URLs are structured
