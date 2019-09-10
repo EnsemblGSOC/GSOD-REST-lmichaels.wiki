@@ -23,15 +23,13 @@ This API lets you:
 
 * Analyse variation data through the Linkage Disequilibrium (LD), Transcript Haplotypes and Variant Effect Predictor (VEP) endpoints.
 
-The Ensembl REST API offers a stable service that is versioned with archives. It is read only, limited by network latency and does not cover our complete database.
+The Ensembl REST API offers a stable service that is versioned with archives. It is read only, limited by network latency and does not cover our complete database. (For additional API access to the Ensembl database, you can use the [Ensembl Perl API](https://www.ensembl.org/info/docs/api/index.html).)
 
 **About REST APIs**. [REST APIs](https://technologyadvice.com/blog/information-technology/how-to-use-an-api/) use the HTTP protocol to perform request-and-response interactions between clients and servers (for example, your computer requests a resource, and an API server responds to the request). The client making the request for the resource and the API server providing the response can use any programming language or platform — it doesn’t matter because the message request and response are made through a common HTTP web protocol.
 
 REST APIs focus on resources (that is, things, rather than actions) and ways to access the resources. Resources are typically different types of information. You access the resources through URLs (Uniform Resource Locators), just like going to a URL in your browser retrieves an information resource. The URLs are accompanied by a method that specifies how you want to interact with the resource.
 
 Common methods include GET (read), POST (create), PUT (update), and DELETE (remove).
-
-**Additional functionality in the Perl API**. Note that, while robust, the Ensembl REST API provides a subset of the functionality that is present in the [Ensembl Perl API](https://www.ensembl.org/info/docs/api/index.html).
 
 ## Authentication
 
@@ -51,7 +49,7 @@ That means that everything is working properly.
 
 **Do a simple lookup:**
 
-Find the species and database for a single identifier, for example, gene, transcript, or protein.
+Find the species and database for a single identifier, for example, a gene, transcript, or protein.
 
 The syntax for this is:
 
@@ -59,7 +57,7 @@ The syntax for this is:
 
 The one required `id` parameter is the Ensembl-generated stable ID.
 
-Ensembl assigns stable IDs to features (such as genes, transcripts, and proteins) to unambiguously identify these features in the Ensembl database. Although feature names can change, stable IDs continue to refer to the same genomic features.
+Ensembl assigns [stable IDs](https://www.ensembl.org/info/genome/stable_ids/index.html) to features (such as genes, transcripts, and proteins) to unambiguously identify these features in the Ensembl database. Although feature names can change, stable IDs continue to refer to the same genomic features.
 
 For example, to get the Ensembl stable ID of the HGNC gene code `ABCA1`:
 
