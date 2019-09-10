@@ -164,11 +164,27 @@ Your results should look something like this:
 
 **Do this in cURL**
 
-To be provided
+`$ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1' -H 'Content-type:application/json' | json_pp`
 
-**Do this in Python**
+**Do this in Python3**
 
-To be provided
+```
+
+import requests, sys
+ 
+server = "https://rest.ensembl.org"
+ext = "/lookup/id/ENSG00000165029?"
+ 
+r = requests.get(server+ext, headers={ "Content-Type" : "application/json"})
+ 
+if not r.ok:
+  r.raise_for_status()
+  sys.exit()
+ 
+decoded = r.json()
+print(repr(decoded))
+
+```
 
 
 ## How URLs are structured
