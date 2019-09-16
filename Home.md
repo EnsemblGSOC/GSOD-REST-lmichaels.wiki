@@ -59,7 +59,7 @@ The one required `id` parameter is the Ensembl-generated stable ID.
 
 Ensembl assigns [stable IDs](https://www.ensembl.org/info/genome/stable_ids/index.html) to features (such as genes, transcripts, and proteins) to unambiguously identify these features in the Ensembl database. Although feature names can change, stable IDs continue to refer to the same genomic features.
 
-For example, to get the Ensembl stable ID of the HGNC gene code `ABCA1`:
+For example, to get the Ensembl stable ID of the HGNC gene symbol `ABCA1`:
 
 Point your browser to http://www.ensembl.org/index.html?redirect=no
 
@@ -69,7 +69,7 @@ You will get the following resulting page:
 
 http://www.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000165029;r=9:104781006-104928155
 
-The page's heading lists the gene code `ABCA1` followed by the Ensembl stable ID, which is `ENSG00000165029`
+The page's heading lists the gene symbol `ABCA1` followed by the Ensembl stable ID, which is `ENSG00000165029`
 
 Pass in the stable ID to get the lookup results -- just type this into your browser:
 
@@ -204,4 +204,6 @@ print(repr(decoded))
 * Link to training page
 
 * Info on helper_functions that are used in the training course
+
+
 
