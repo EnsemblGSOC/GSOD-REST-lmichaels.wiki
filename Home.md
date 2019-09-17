@@ -47,9 +47,23 @@ If you get something that looks like this:
 
 That means that everything is working properly.
 
-**Do a simple lookup:**
+**Do 2 simple lookups:**
 
-Find the species and database for a single identifier, for example, a gene, transcript, or protein.
+** Lookup 1 **
+
+First, find basic gene symbol and species information, using the syntax:
+
+`GET lookup/symbol/:species/:symbol`
+
+For the `symbol` and `species` parameters, use the gene symbol and species names provided by relevant external databases.
+
+For example, using the species `homo_sapiens` and gene symbol `BRCA2`, you can use this cURL example:
+
+`curl 'https://rest.ensembl.org/lookup/symbol/homo_sapiens/BRCA2?expand=1' -H 'Content-type:application/json'`
+
+** Lookup 2 **
+
+Now, dive a bit deeper into Ensembl resources by using the Ensembl stable ID to find the species and database for a single identifier, for example, a gene, transcript, or protein.
 
 The syntax for this is:
 
@@ -204,6 +218,4 @@ print(repr(decoded))
 * Link to training page
 
 * Info on helper_functions that are used in the training course
-
-
 
