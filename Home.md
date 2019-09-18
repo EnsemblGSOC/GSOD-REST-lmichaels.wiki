@@ -227,7 +227,7 @@ An Ensembl REST URL has three main parts:
 
 * The `/phenotype/accession/:species/:accession` endpoint indicates you are interested in phenotype annotations.
 
-* The `/sequence/id/:id` endpoint indicates you are interested in sequene information.
+* The `/sequence/id/:id` endpoint indicates you are interested in sequence information.
 
 **Parameters**. Parameters specify details of how you want to interact with the resource. There are three main types of parameters:
 
@@ -245,7 +245,7 @@ Continuing with this example, the `lookup/id/:id` endpoint says that you want lo
 
 Typically, you use query parameters to filter the information you want returned, as well as to specify the format.
 
-For example, this endpoint uses the `?content-type=application/json` query parameter to say that the response should be formatted in JSON:
+For example, this endpoint uses the `content-type=application/json` query parameter to say that the response should be formatted in JSON:
 
 `/info/species?content-type=application/json`
 
@@ -257,7 +257,7 @@ In the Ensembl REST API, they often include an array of values, such as the ones
 
 This endpoint finds the species and database for a set of symbols in a linked external database. Unknown symbols are omitted from the response.
 
-Here is an example of how you can pass in this required set of symbols from the linked external database in a request body parameter:
+Here is an example of how you can pass in this required set of symbols -- in this case the symbols `BRCA2` and `BRAF` -- in a request body parameter:
 
 ```
 
