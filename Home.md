@@ -229,7 +229,19 @@ An Ensembl REST URL has three main parts:
 
 * The `/sequence/id/:id` endpoint indicates you are interested in sequene information.
 
-**Parameters**. Parameters specify details of how you want to interact with the resource.
+**Parameters**. Parameters specify details of how you want to interact with the resource. Depending on the endpoint, parameters can be required or optional -- and some endpoints take no parameters at all.
+
+There are three main types of parameters:
+
+* Path
+
+* Query
+
+* Request body
+
+**Path parameters** are part of the endpoint itself. In the Ensemmbl REST documentation, path parameters are preceded by a colon. For example, the parameter for an Ensembl stable ID is `:id`. 
+
+Continuing with this example, the `lookup/id/:id` endpoint indicates that you want lookup information about the feature represented by a specific stable ID. In this case, you would replace `:id` with an actual stable ID like `ENSG00000165029`. 
 
 
 
