@@ -229,9 +229,7 @@ An Ensembl REST URL has three main parts:
 
 * The `/sequence/id/:id` endpoint indicates you are interested in sequene information.
 
-**Parameters**. Parameters specify details of how you want to interact with the resource. Depending on the endpoint, parameters can be required or optional -- and some endpoints take no parameters at all.
-
-There are three main types of parameters:
+**Parameters**. Parameters specify details of how you want to interact with the resource. There are three main types of parameters:
 
 * Path
 
@@ -241,9 +239,32 @@ There are three main types of parameters:
 
 **Path parameters** are part of the endpoint itself. In the Ensemmbl REST documentation, path parameters are preceded by a colon. For example, the parameter for an Ensembl stable ID is `:id`. 
 
-Continuing with this example, the `lookup/id/:id` endpoint indicates that you want lookup information about the feature represented by a specific stable ID. In this case, you would replace `:id` with an actual stable ID like `ENSG00000165029`. 
+Continuing with this example, the `lookup/id/:id` endpoint says that you want lookup information about the feature represented by a specific stable ID. In this case, you would replace `:id` with an actual stable ID like `ENSG00000165029`. 
 
+**Query parameters** are key-value pairs that are appended to the end of an endpoint using a question mark (?) to introduce the first query parameter, and a semi-colon (;) to introduce subsequent parameters. 
 
+Typically, you use query parameters to filter the information you want returned, as well as to specify the format.
+
+For example, this endpoint uses the `?content-type=application/json` query parameter to say that the response should be formatted in JSON:
+
+`/info/species?content-type=application/json`
+
+**Request body** parameters are typically used in POST operations. Depending on the language, they are sometimes preceded by the `-d` argument.
+
+In the Ensembl REST API, they often include an array of values, such as the ones that are passed in with the POST operation associated with the following endpoint:
+
+`lookup/symbol/:species/:symbol`
+
+This endpoint finds the species and database for a set of symbols in a linked external database. Unknown symbols are omitted from the response.
+
+Here is an example of how you can pass in this required set of symbols from the linked external database in a request body parameter:
+
+```
+
+curl 'https://rest.ensembl.org/lookup/symbol/homo_sapiens' -H 'Content-type:application/json' \
+-H 'Accept:application/json' -X POST -d '{ "symbols" : ["BRCA2", "BRAF" ] }'
+
+```
 
 ## Required and optional parameters and how to find them
 
@@ -253,4 +274,3 @@ Continuing with this example, the `lookup/id/:id` endpoint indicates that you wa
 * Link to training page
 
 * Info on helper_functions that are used in the training course
-
