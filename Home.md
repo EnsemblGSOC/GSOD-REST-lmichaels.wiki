@@ -47,7 +47,7 @@ If you get something that looks like this:
 
 That means that everything is working properly.
 
-**Do 2 simple lookups:**
+**Do two simple lookups:**
 
 ** Lookup 1 **
 
@@ -69,21 +69,25 @@ The syntax for this is:
 
 `GET lookup/id/:id`
 
-The one required `id` parameter is the Ensembl-generated stable ID.
+The one required `id` parameter is the Ensembl-generated stable ID. 
 
 Ensembl assigns [stable IDs](https://www.ensembl.org/info/genome/stable_ids/index.html) to features (such as genes, transcripts, and proteins) to unambiguously identify these features in the Ensembl database. Although feature names can change, stable IDs continue to refer to the same genomic features.
 
-For example, to get the Ensembl stable ID of the HGNC gene symbol `ABCA1`:
+If you don't know the stable ID of the feature you are interested in, you can use the [search box on the main Ensembl website](http:www.ensembl.org).
 
-Point your browser to http://www.ensembl.org/index.html?redirect=no
+> **More details on getting the stable ID**
 
-In the search box, type in `ABCA1`.
+> For example, to get the Ensembl stable ID of the HGNC gene symbol `ABCA1`:
 
-You will get the following resulting page:
+> Point your browser to http://www.ensembl.org/index.html?redirect=no
 
-http://www.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000165029;r=9:104781006-104928155
+> In the search box, type in `ABCA1`.
 
-The page's heading lists the gene symbol `ABCA1` followed by the Ensembl stable ID, which is `ENSG00000165029`
+> You will get the following resulting page:
+
+> http://www.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000165029;r=9:104781006-104928155
+
+> The page's heading lists the gene symbol `ABCA1` followed by the Ensembl stable ID, which is `ENSG00000165029`
 
 Pass in the stable ID to get the lookup results -- just type this into your browser:
 
@@ -208,6 +212,25 @@ print(repr(decoded))
 
 
 ## How URLs are structured
+
+An Ensembl REST URL has three main parts:
+
+* Base URL
+
+* Endpoint
+
+* Parameters 
+
+**Base URL**. The base URL is `http:rest.ensembl.org`. 
+
+**Endpoint**. An endpoint indicates which Ensembl resource you are interested in. Some examples:
+
+* The `/phenotype/accession/:species/:accession` endpoint indicates you are interested in phenotype annotations.
+
+* The `/sequence/id/:id` endpoint indicates you are interested in sequene information.
+
+**Parameters**. Parameters specify details of how you want to interact with the resource.
+
 
 
 ## Required and optional parameters and how to find them
