@@ -57,7 +57,7 @@ First, find basic gene symbol and species information, using the syntax:
 
 For the `symbol` and `species` parameters, use the gene symbol and species names provided by relevant external databases.
 
-For example, using the species `homo_sapiens` and gene symbol `BRCA2`, you can use this cURL example:
+For example, using the species `homo_sapiens` and gene symbol `_BRCA2_`, you can use this cURL example:
 
 `curl 'https://rest.ensembl.org/lookup/symbol/homo_sapiens/BRCA2?expand=1' -H 'Content-type:application/json'`
 
