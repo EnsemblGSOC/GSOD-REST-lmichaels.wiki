@@ -15,7 +15,7 @@
 
 ## Introduction
 
-The Ensembl REST API provides language agnostic programmatic access to genomic data on the Ensembl database.
+The Ensembl REST API provides language agnostic programmatic access to data on the Ensembl database.
 
 This API lets you:
 
@@ -29,7 +29,7 @@ The Ensembl REST API offers a stable service that is versioned with archives. It
 
 REST APIs focus on resources (that is, things, rather than actions) and ways to access the resources. Resources are typically different types of information. You access the resources through URLs (Uniform Resource Locators), just like going to a URL in your browser retrieves an information resource. The URLs are accompanied by a method that specifies how you want to interact with the resource.
 
-Common methods include GET (read), POST (create), PUT (update), and DELETE (remove).
+The Ensembl REST API uses the GET method to obtain information from the Ensembl database, and the POST method to write to the database.
 
 ## Authentication
 
