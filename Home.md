@@ -29,7 +29,7 @@ The Ensembl REST API offers a stable service that is versioned with archives. It
 
 REST APIs focus on resources (that is, things, rather than actions) and ways to access the resources. Resources are typically different types of information. You access the resources through URLs (Uniform Resource Locators), just like going to a URL in your browser retrieves an information resource. The URLs are accompanied by a method that specifies how you want to interact with the resource.
 
-The Ensembl REST API uses the GET method to obtain information from the Ensembl database, and the POST method to write to the database.
+The Ensembl REST API uses only the GET and POST methods. It uses the GET method to obtain information from the Ensembl database and the POST method to write to the database.
 
 ## Authentication
 
@@ -221,7 +221,7 @@ An Ensembl REST URL has three main parts:
 
 * Parameters 
 
-**Base URL**. The base URL is `http:rest.ensembl.org`. 
+**Base URL**. The base URL is `https:rest.ensembl.org`. 
 
 **Endpoint**. An endpoint indicates which Ensembl resource you are interested in. Some examples:
 
@@ -241,7 +241,7 @@ An Ensembl REST URL has three main parts:
 
 Continuing with this example, the `lookup/id/:id` endpoint says that you want lookup information about the feature represented by a specific stable ID. In this case, you would replace `:id` with an actual stable ID like `ENSG00000165029`. 
 
-**Query parameters** are key-value pairs that are appended to the end of an endpoint using a question mark (?) to introduce the first query parameter, and a semi-colon (;) to introduce subsequent parameters. 
+**Query parameters** are key-value pairs that are appended to the end of an endpoint using a question mark (?) to introduce the first query parameter and a semi-colon (;) to introduce subsequent parameters. 
 
 Typically, you use query parameters to filter the information you want returned, as well as to specify the format.
 
