@@ -51,13 +51,13 @@ That means that everything is working properly.
 
 ** Lookup 1 **
 
-First, find basic gene symbol and species information, using the syntax:
+First, find information for a symbol in a linked external database, using the syntax:
 
 `GET lookup/symbol/:species/:symbol`
 
 For the `symbol` and `species` parameters, use the gene symbol and species names provided by relevant external databases.
 
-For example, using the species `homo_sapiens` and gene symbol `BRCA2`, you can use this cURL example:
+For example, using the species `homo_sapiens` and gene symbol *BRCA2*, you can use this cURL example:
 
 `curl 'https://rest.ensembl.org/lookup/symbol/homo_sapiens/BRCA2?expand=1' -H 'Content-type:application/json'`
 
@@ -77,17 +77,17 @@ If you don't know the stable ID of the feature you are interested in, you can us
 
 > **More details on getting the stable ID**
 
-> For example, to get the Ensembl stable ID of the HGNC gene symbol `ABCA1`:
+> For example, to get the Ensembl stable ID of the HGNC gene symbol *ABCA1*:
 
 > Point your browser to http://www.ensembl.org/index.html?redirect=no
 
-> In the search box, type in `ABCA1`.
+> In the search box, type in *ABCA1*.
 
 > You will get the following resulting page:
 
 > http://www.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000165029;r=9:104781006-104928155
 
-> The page's heading lists the gene symbol `ABCA1` followed by the Ensembl stable ID, which is `ENSG00000165029`
+> The page's heading lists the gene symbol *ABCA1* followed by the Ensembl stable ID, which is `ENSG00000165029`
 
 Pass in the stable ID to get the lookup results -- just type this into your browser:
 
