@@ -231,17 +231,17 @@ An Ensembl REST URL has three main parts:
 
 **Parameters**. Parameters specify details of how you want to interact with the resource. There are three main types of parameters:
 
-* Path
+* Required
 
-* Query
+* Optional
 
-* Request body
+* Message
 
-**Path parameters** are part of the endpoint itself. In the Ensemmbl REST documentation, path parameters are preceded by a colon. For example, the parameter for an Ensembl stable ID is `:id`. 
+**Required parameters** (also known as path parameters) are part of the endpoint itself. In the Ensembl REST documentation, path parameters are preceded by a colon. For example, the parameter for an Ensembl stable ID is `:id`. 
 
 Continuing with this example, the `lookup/id/:id` endpoint says that you want lookup information about the feature represented by a specific stable ID. In this case, you would replace `:id` with an actual stable ID like `ENSG00000165029`. 
 
-**Query parameters** are key-value pairs that are appended to the end of an endpoint using a question mark (?) to introduce the first query parameter and a semi-colon (;) to introduce subsequent parameters. 
+**Optionsl parameters** (also known as query parameters) are key-value pairs that are appended to the end of an endpoint using a question mark (?) to introduce the first parameter and a semi-colon (;) to introduce subsequent parameters. 
 
 Typically, you use query parameters to filter the information you want returned, as well as to specify the format.
 
@@ -249,7 +249,7 @@ For example, this endpoint uses the `content-type=application/json` query parame
 
 `/info/species?content-type=application/json`
 
-**Request body** parameters are typically used in POST operations. Depending on the language, they are sometimes preceded by the `-d` argument.
+**Message** parameters (also known as request body parameters) are typically used in POST operations. Depending on the language, they are sometimes preceded by the `-d` argument.
 
 In the Ensembl REST API, they often include an array of values, such as the ones that are passed in with the POST operation associated with the following endpoint:
 
