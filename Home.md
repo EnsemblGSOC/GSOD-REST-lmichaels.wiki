@@ -241,7 +241,7 @@ An Ensembl REST URL has three main parts:
 
 Continuing with this example, the `lookup/id/:id` endpoint says that you want lookup information about the feature represented by a specific stable ID. In this case, you would replace `:id` with an actual stable ID like `ENSG00000165029`. 
 
-**Optionsl parameters** (also known as query parameters) are key-value pairs that are appended to the end of an endpoint using a question mark (?) to introduce the first parameter and a semi-colon (;) to introduce subsequent parameters. 
+**Optional parameters** (also known as query parameters) are key-value pairs that are appended to the end of an endpoint using a question mark (?) to introduce the first parameter and a semi-colon (;) to introduce subsequent parameters. 
 
 Typically, you use query parameters to filter the information you want returned, as well as to specify the format.
 
@@ -265,8 +265,6 @@ curl 'https://rest.ensembl.org/lookup/symbol/homo_sapiens' -H 'Content-type:appl
 -H 'Accept:application/json' -X POST -d '{ "symbols" : ["BRCA2", "BRAF" ] }'
 
 ```
-
-## Required and optional parameters and how to find them
 
 
 ## Additional training resources
