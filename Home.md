@@ -8,8 +8,6 @@
 
 [How URLs are structured](#how-urls-are-structured)
 
-[Required and optional parameters and how to find them](#required-and-optional-parameters-and-how-to-find-them)
-
 [Additional training resources](#additional-training-resources)
 
 
@@ -249,7 +247,42 @@ For example, this endpoint uses the `content-type=application/json` query parame
 
 `/info/species?content-type=application/json`
 
-**Message** parameters (also known as request body parameters) are typically used in POST operations. Depending on the language, they are sometimes preceded by the `-d` argument.
+**Message** parameters (also known as request body parameters) are typically used in POST operations. Depending on the language, they are sometimes preceded by the `-d` argument. In the Ensembl REST API, they often include an array of values.
+
+### Additional parameter examples in the context of URL structure ###
+
+**GET example with one optional parameter**
+
+Starting with the following simple `GET` example endpoint that we used before:
+
+`GET lookup/id/:id`
+
+You replace the **required** `:id` parameter with the Ensembl stable ID.
+
+Now, suppose you want to add some optional parameters, such as the `expand` parameter, which gives you information not just about the gene, but also about its transcripts, translations and exons. 
+
+Here is what the [reference API doc](https://rest.ensembl.org):
+
+<insert screenshot, once i figure out how to do this>
+
+Basically, you set the `expand` parameter to `1`, as shown below.
+
+< again, insert marked up screenshot of this sample URL, once I figure out how to get that screenshot up there>
+
+<https://rest.ensembl.org/lookup/id/ENSG00000165029?content-type=application/json;expand=1>
+
+The following example assumes that:
+
+* Your `id` required (path) parameter is `ENSG00000165029`
+
+* You want to use the standard JSON format in the optional parameter `content-type=application/json`
+
+* You want to add the additional optional `expand` parameter of `expand=1`
+
+Your URL will look something like this:
+
+
+**probably get rid of this stuff later**
 
 In the Ensembl REST API, they often include an array of values, such as the ones that are passed in with the POST operation associated with the following endpoint:
 
