@@ -267,27 +267,7 @@ In this example, you need to supply the following two parameters:
 
 **Sample cURL request**
 
-
-
-
-
-
-
-Basically, you set the `expand` parameter to `1`, as shown below.
-
-< again, insert marked up screenshot of this sample URL, once I figure out how to get that screenshot up there>
-
-<https://rest.ensembl.org/lookup/id/ENSG00000165029?content-type=application/json;expand=1>
-
-The following example assumes that:
-
-* Your `id` required (path) parameter is `ENSG00000165029`
-
-* You want to use the standard JSON format in the optional parameter `content-type=application/json`
-
-* You want to add the additional optional `expand` parameter of `expand=1`
-
-Your URL will look something like this:
+![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_3.png)
 
 
 **probably get rid of this stuff later**
