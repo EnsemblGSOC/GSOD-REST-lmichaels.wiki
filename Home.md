@@ -249,21 +249,23 @@ For example, this endpoint uses the `content-type=application/json` query parame
 
 **Message** parameters (also known as request body parameters) are typically used in POST operations. Depending on the language, they are sometimes preceded by the `-d` argument. In the Ensembl REST API, they often include an array of values.
 
-### Additional parameter examples in the context of URL structure ###
+### URL structure examples ###
 
 **GET example with one optional parameter**
 
-Starting with the following simple `GET` example endpoint that we used before:
+Continuing with the simple `GET lookup/id/:id` example that we used before, first take a look at the API reference documentation for this operation:
 
-`GET lookup/id/:id`
+![API reference doc example 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/ref_api_doc_example_11.png)
 
-You replace the **required** `:id` parameter with the Ensembl stable ID.
+In this example, you need to supply the following two parameters:
 
-Now, suppose you want to add some optional parameters, such as the `expand` parameter, which gives you information not just about the gene, but also about its transcripts, translations and exons. 
+* Required parameter: Replace the **required** `:id` parameter with the Ensembl stable ID.
 
-Here is what the [reference API doc](https://rest.ensembl.org):
+* Optional parameter: Set the optional `expand` parameter to `1`, which gives you information not just about the gene, but also about its transcripts, translations and exons. 
 
-<insert screenshot, once i figure out how to do this>
+
+
+
 
 Basically, you set the `expand` parameter to `1`, as shown below.
 
