@@ -251,7 +251,7 @@ For example, this endpoint uses the `content-type=application/json` query parame
 
 ### URL structure examples ###
 
-**GET example with one optional parameter**
+#### GET example with one optional parameter ####
 
 Continuing with the simple `GET lookup/id/:id` example that we used before, first take a look at the API reference documentation for this operation:
 
@@ -259,9 +259,15 @@ Continuing with the simple `GET lookup/id/:id` example that we used before, firs
 
 In this example, you need to supply the following two parameters:
 
-* Required parameter: Replace the **required** `:id` parameter with the Ensembl stable ID.
+* Required parameter: Replace the required `:id` parameter with an Ensembl stable ID. In this example, use the stable ID of `ENSG00000165029`.
 
-* Optional parameter: Set the optional `expand` parameter to `1`, which gives you information not just about the gene, but also about its transcripts, translations and exons. 
+* Optional parameter: Set the optional `expand` parameter to `1`. Setting `expand` to `1` gives you information not just about the gene, but also about its transcripts, translations and exons. The syntax for this is `expand=1`.
+
+* Note on one other "generic" optional parameter. The `content-type=application/json` header parameter is used in many Ensembl endpoints to say that the response should be formatted in JSON. Because this parameter can be used in all the Ensembl endpoints, it is not explicitly called out in the documentation for each individual endpoint, but you will often see it in the sample requests, as shown below:
+
+**Sample cURL request**
+
+
 
 
 
