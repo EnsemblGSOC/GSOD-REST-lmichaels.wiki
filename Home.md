@@ -284,7 +284,7 @@ Now consider the `POST vep/:species/id` endpoint. This operation fetches variant
 
 Take a look at the reference API doc for the `POST vep/:species/id` endpoint:
 
-![API reference doc for VEP example](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/vep_2.png)
+![API reference doc for VEP example](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/vep_4.png)
 
 As you can see, the cURL example shows that you can pass in the REQUIRED `:species` of `human`.
 
