@@ -278,37 +278,17 @@ The following diagram breaks down the individual pieces of this one-line request
 
 ![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_6.png)
 
-### POST example with MESSAGE parameters ###
+#### POST example with MESSAGE parameters ####
 
-First, take a look at the `POST vep/:species/id` endpoint. 
-
-This operation fetches variant consequences for multiple IDs. You provide these IDs in MESSAGE variables.
+Now consider the `POST vep/:species/id` endpoint. This operation fetches variant consequences for multiple IDs. You provide these IDs in MESSAGE parameters.
 
 Take a look at the reference API doc for the `POST vep/:species/id` endpoint:
 
+![API reference doc for VEP example](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/vep_2.png)
 
+As you can see, the cURL example shows that you can pass in the REQUIRED `:species` of `human`.
 
-
-
-
-
-
-**probably get rid of this stuff later**
-
-In the Ensembl REST API, they often include an array of values, such as the ones that are passed in with the POST operation associated with the following endpoint:
-
-`lookup/symbol/:species/:symbol`
-
-This endpoint finds the species and database for a set of symbols in a linked external database. Unknown symbols are omitted from the response.
-
-Here is an example of how you can pass in this required set of symbols -- in this case the symbols `BRCA2` and `BRAF` -- in a request body parameter:
-
-```
-
-curl 'https://rest.ensembl.org/lookup/symbol/homo_sapiens' -H 'Content-type:application/json' \
--H 'Accept:application/json' -X POST -d '{ "symbols" : ["BRCA2", "BRAF" ] }'
-
-```
+In addition, you can use the cURL `-d '{ "ids" : ["rs56116432", "COSM476" ] }` directive to pass in an array of the MESSAGE parameter IDs you want information for. In this case, the IDs are `rs56116432` and `COSM476`.
 
 
 ## Additional training resources
