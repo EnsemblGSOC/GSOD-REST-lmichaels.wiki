@@ -253,19 +253,28 @@ For example, this endpoint uses the `content-type=application/json` query parame
 
 #### GET example with one optional parameter ####
 
-Continuing with the simple `GET lookup/id/:id` example that we used before, first take a look at the API reference documentation for this operation:
+Continuing with the simple `GET lookup/id/:id` example, first take a look at the API reference documentation for this operation:
 
 ![API reference doc example 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/ref_api_doc_example_11.png)
 
-In this example, you need to supply the following two parameters:
+In this example, you need to supply the following parameters:
 
 * Required parameter: Replace the required `:id` parameter with an Ensembl stable ID. In this example, use the stable ID of `ENSG00000165029`.
 
 * Optional parameter: Set the optional `expand` parameter to `1`. Setting `expand` to `1` gives you information not just about the gene, but also about its transcripts, translations and exons. The syntax for this is `expand=1`.
 
-* Note on one other "generic" optional parameter. The `content-type=application/json` header parameter is used in many Ensembl endpoints to say that the response should be formatted in JSON. Because this parameter can be used in all the Ensembl endpoints, it is not explicitly called out in the documentation for each individual endpoint, but you will often see it in the sample requests, as shown below:
+* Note on one other "generic" optional parameter. The `content-type=application/json` parameter is used in many Ensembl endpoints to say that the response should be formatted in JSON. Because this parameter can be used in all the Ensembl endpoints, it is not explicitly called out in the documentation for each individual endpoint, but you will often see it in the sample requests, as shown below:
 
 **Sample cURL request**
+
+Here is the cURL request as you would type it in -- all on one line:
+
+```
+
+$ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1' -H 'Content-type:application/json' | json_pp
+
+```
+The following diagram breaks down the individual pieces of this one-line request, using the `\` character to indicate that all the "pieces" should be concatenated into one line. 
 
 ![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_3.png)
 
