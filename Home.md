@@ -271,12 +271,12 @@ Here is the cURL request as you would type it in -- all on one line:
 
 ```
 
-$ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1' -H 'Content-type:application/json' | json_pp
+$ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1' -H 'Content-type:application/json'
 
 ```
 The following diagram breaks down the individual pieces of this one-line request, using the `\` character to indicate that all the "pieces" should be concatenated into one line. 
 
-![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_3.png)
+![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_6.png)
 
 
 **probably get rid of this stuff later**
