@@ -253,7 +253,7 @@ For example, this endpoint uses the `content-type=application/json` query parame
 
 #### GET example with one optional parameter ####
 
-Continuing with the simple `GET lookup/id/:id` example, first take a look at the API reference documentation for this operation:
+Continuing with the simple `GET lookup/id/:id` example, first take a look at the [API reference documentation](https://rest.ensembl.org/documentation/info/lookup) for this operation:
 
 ![API reference doc example 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/ref_api_doc_example_11.png)
 
@@ -282,13 +282,15 @@ The following diagram breaks down the individual pieces of this one-line request
 
 Now consider the `POST vep/:species/id` endpoint. This operation fetches variant consequences for multiple IDs. You provide these IDs in MESSAGE parameters.
 
-Take a look at the reference API doc for the `POST vep/:species/id` endpoint:
+Take a look at the [reference API doc](https://rest.ensembl.org/documentation/info/vep_id_post) for the `POST vep/:species/id` endpoint:
 
 ![API reference doc for VEP example](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/vep_4.png)
 
-As you can see, the cURL example shows that you can pass in the REQUIRED `:species` of `human`.
+* **REQUIRED** parameter: As you can see, the cURL example shows that you can pass in the REQUIRED `:species` parameter of `human`.
 
-In addition, you can use the cURL `-d '{ "ids" : ["rs56116432", "COSM476" ] }` directive to pass in an array of the MESSAGE parameter IDs you want information for. In this case, the IDs are `rs56116432` and `COSM476`.
+* **MESSAGE** parameters: In addition, you can use the cURL `-d '{ "ids" : ["rs56116432", "COSM476" ] }` directive to pass in an array of the MESSAGE parameter IDs you want information for. 
+
+  In this case, the IDs are `rs56116432` and `COSM476`.
 
 
 ## Additional training resources
