@@ -37,7 +37,7 @@ The Ensembl REST API does not require authentication.
 
 First, **test your connection**:
 
-http://rest.ensembl.org/info/ping?content-type=application/json
+https://rest.ensembl.org/info/ping?content-type=application/json
 
 If you get something that looks like this:
 
@@ -71,25 +71,25 @@ The one required `id` parameter is the Ensembl-generated stable ID.
 
 Ensembl assigns [stable IDs](https://www.ensembl.org/info/genome/stable_ids/index.html) to features (such as genes, transcripts, and proteins) to unambiguously identify these features in the Ensembl database. Although feature names can change, stable IDs continue to refer to the same genomic features.
 
-If you don't know the stable ID of the feature you are interested in, you can use the [search box on the main Ensembl website](http:www.ensembl.org).
+If you don't know the stable ID of the feature you are interested in, you can use the [search box on the main Ensembl website](https:www.ensembl.org).
 
 > **More details on getting the stable ID**
 
 > For example, to get the Ensembl stable ID of the HGNC gene symbol *ABCA1*:
 
-> Point your browser to http://www.ensembl.org/index.html?redirect=no
+> Point your browser to https://www.ensembl.org/index.html?redirect=no
 
 > In the search box, type in *ABCA1*.
 
 > You will get the following resulting page:
 
-> http://www.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000165029;r=9:104781006-104928155
+> https://www.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000165029;r=9:104781006-104928155
 
 > The page's heading lists the gene symbol *ABCA1* followed by the Ensembl stable ID, which is `ENSG00000165029`
 
 Pass in the stable ID to get the lookup results -- just type this into your browser:
 
-http://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1;content-type=application/json
+https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1;content-type=application/json
 
 Your results should look something like this:
 
