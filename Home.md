@@ -244,13 +244,15 @@ An Ensembl REST URL has three main parts:
 
 Continuing with this example, the `lookup/id/:id` endpoint says that you want lookup information about the feature represented by a specific stable ID. In this case, you would replace `:id` with an actual stable ID like `ENSG00000165029`. 
 
-**Optional parameters** (also known as query parameters) are key-value pairs that are appended to the end of an endpoint using a question mark (?) to introduce the first parameter and a semi-colon (;) to introduce subsequent parameters. 
+**Optional parameters** (also known as query and header parameters) are key-value pairs that are appended to the end of an endpoint using a question mark (?) to introduce the first parameter and a semi-colon (;) to introduce subsequent parameters.
 
-Typically, you use query parameters to filter the information you want returned, as well as to specify the format.
+Typically, you use these parameters to filter the information you want returned, as well as to specify the format.
 
-For example, this endpoint uses the `content-type=application/json` query parameter to say that the response should be formatted in JSON:
+For example, this endpoint uses the `expand=1` query parameter to say that the response should include information not just about the gene, but also about its transcripts, translations and exons.
 
-`/info/species?content-type=application/json`
+```
+$ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1'
+```
 
 **Message** parameters (also known as request body parameters) are typically used in POST operations. Depending on the language, they are sometimes preceded by the `-d` argument. In the Ensembl REST API, they often include an array of values.
 
