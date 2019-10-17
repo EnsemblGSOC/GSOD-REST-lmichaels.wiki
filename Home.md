@@ -27,6 +27,11 @@ The Ensembl REST API offers a stable service that is versioned with archives. It
 
 REST APIs focus on resources (that is, things, rather than actions) and ways to access the resources. Resources are typically different types of information. You access the resources through URLs (Uniform Resource Locators), just like going to a URL in your browser retrieves an information resource. The URLs are accompanied by a method that specifies how you want to interact with the resource.
 
+* A GET method retrieves a resource.
+* A POST method creates a resource.
+* A PUT method updates an existing resource.
+* A DELETE method removes a resource. 
+
 The Ensembl REST API uses only the GET and POST methods. It uses the GET method to obtain information from the Ensembl database and the POST method to write to the database.
 
 ## Authentication
