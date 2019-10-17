@@ -280,10 +280,8 @@ Here is the cURL request as you would type it in -- all on one line:
 
 $ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1' -H 'Content-type:application/json'
 
-```
-The following diagram breaks down the individual pieces of this one-line request, using the `\` character to indicate that all the "pieces" of the cURL command should be concatenated into one line. 
-
-![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_6.png)
+``` 
+![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_8.png)
 
 #### POST example with MESSAGE parameters ####
 
