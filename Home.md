@@ -281,7 +281,7 @@ Here is the cURL request as you would type it in -- all on one line:
 $ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1' -H 'Content-type:application/json'
 
 ``` 
-![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_8.png)
+![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_9.png)
 
 #### POST example with MESSAGE parameters ####
 
