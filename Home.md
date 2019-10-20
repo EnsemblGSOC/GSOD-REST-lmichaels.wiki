@@ -300,6 +300,7 @@ Take a look at the [reference API doc](https://rest.ensembl.org/documentation/in
 
 ## Additional training resources
 
-* Link to training page
+* Ensembl provides [a training course](https://www.ebi.ac.uk/training/online/course/ensembl-rest-api) that uses Jupyter Notebooks provided by Microsoft Azure to walk you through the APIs and practice writing scripts to access Ensembl data.
+
 
 * Info on helper_functions that are used in the training course
