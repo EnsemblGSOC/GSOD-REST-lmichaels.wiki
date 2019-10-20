@@ -291,9 +291,9 @@ Take a look at the [reference API doc](https://rest.ensembl.org/documentation/in
 
 ![API reference doc for VEP example](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/vep_4.png)
 
-* **REQUIRED** parameter: As you can see, the cURL example shows that you can pass in the REQUIRED `:species` parameter of `human`.
+* **REQUIRED** parameter: As you can see, the cURL example shows that you need to pass in the REQUIRED `:species` parameter of `human`.
 
-* **MESSAGE** parameters: In addition, you can use the cURL `-d '{ "ids" : ["rs56116432", "COSM476" ] }` directive to pass in an array of the MESSAGE parameter IDs you want information for. 
+* **MESSAGE** parameters: In addition, you need to use the cURL `-d '{ "ids" : ["rs56116432", "COSM476" ] }` directive to pass in an array of the MESSAGE parameter IDs you want information for. 
 
   In this case, the IDs are `rs56116432` and `COSM476`.
 
