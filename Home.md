@@ -382,5 +382,61 @@ sub fetch_endpoint {
 
 POST helper function
 
+``` perl
+# Fetch an endpoint from the server, allow overriding of the default content type
+sub fetch_endpoint_POST {
+    my $http = HTTP::Tiny->new();
+    my ($server, $extension, $data, $content_type) = @_;
+    $content_type ||= 'application/json';
+    my $response = $http->request( "POST", $server.$extension, { headers => { 'Accept' => $content_type }, content => $data });
+    die "Error: ", $response->{status}, "\n" unless $response->{success};
+    if($content_type eq 'application/json') {
+        return decode_json($response->{content});
+    } else {
+        return $response->{content};
+    }
+}
 
+```
 
+### R helper functions
+
+GET helper function
+
+``` R
+Fetch_endpoint <- function(server, request, content_type){
+    """
+    Fetch an endpoint from the server, allow overriding of default content-type
+    """
+    r <- GET(paste(server, request, sep = ""),  accept(content_type))
+
+    stop_for_status(r)
+
+    if (content_type == 'application/json'){
+        return (fromJSON(content(r, "text")))
+    } else {
+        return (content(r, "text"))
+    }
+}
+
+```
+
+POST helper function
+
+``` R
+
+fetch_endpoint_POST <- function(server, request, content_type){
+    """
+    Fetch an endpoint from the server, allow overriding of default content-type
+    """
+    r <- POST(paste(server, request, sep = ""),  content_type(content_type), accept(content_type), body = data)
+
+    stop_for_status(r)
+
+    if (content_type == 'application/json'){
+        return (fromJSON(content(r, "text")))
+    } else {
+        return (content(r, "text"))
+    }
+}
+```
