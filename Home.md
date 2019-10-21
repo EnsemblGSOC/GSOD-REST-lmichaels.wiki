@@ -10,6 +10,8 @@
 
 [Additional training resources](#additional-training-resources)
 
+[Create Ensembl scripts](#create-ensembl-scripts)
+
 
 ## Introduction
 
@@ -300,7 +302,23 @@ Take a look at the [reference API doc](https://rest.ensembl.org/documentation/in
 
 ## Additional training resources
 
-* Ensembl provides [a training course](https://www.ebi.ac.uk/training/online/course/ensembl-rest-api) that uses Jupyter Notebooks provided by Microsoft Azure to walk you through the APIs and practice writing scripts to access Ensembl data.
+Ensembl provides [a training course](https://www.ebi.ac.uk/training/online/course/ensembl-rest-api) that uses Jupyter Notebooks provided by Microsoft Azure to walk you through the APIs and practice writing scripts to access Ensembl data.
+
+## Create Ensembl scripts
+
+This section provides background information and examples on how to create useful Python, Perl, and R scripts to access the Ensembl database.
+
+At a high level, you:
+
+* Set variables to make requests
+
+* Handle errors
+
+* Decode responses
+
+**First step**: Take a look at this presentation, which walks you through the basics of request, error, and response syntaxes for each language.
+
+**Moving on**: Now that you understand the basics of request variables, error handling, and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
 
 
-* Info on helper_functions that are used in the training course
+
