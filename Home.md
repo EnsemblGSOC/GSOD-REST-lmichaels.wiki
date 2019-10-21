@@ -320,5 +320,26 @@ At a high level, you:
 
 **Moving on**: Now that you understand the basics of request variables, error handling, and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
 
+### Python helper functions
+
+GET helper function
+
+``` python 
+def fetch_endpoint(server, request, content_type):
+    """
+    Fetch an endpoint from the server, allow overriding of default content-type
+    """
+    r = requests.get(server+request, headers={ "Accept" : content_type})
+
+    if not r.ok:
+        r.raise_for_status()
+        sys.exit()
+
+    if content_type == 'application/json':
+        return r.json()
+    else:
+        return r.text
+```
+
 
 
