@@ -340,6 +340,47 @@ def fetch_endpoint(server, request, content_type):
     else:
         return r.text
 ```
+POST helper function
+
+``` python
+def fetch_endpoint_POST(server, request, data, content_type='application/json'):
+
+    r = requests.post(server+request,
+                      headers={ "Content-Type" : content_type},
+                      data=data )
+
+    if not r.ok:
+        r.raise_for_status()
+        sys.exit()
+
+    if content_type == 'application/json':
+        return r.json()
+    else:
+        return r.text
+```
+
+### Perl helper functions
+
+GET helper function
+
+``` perl
+# Fetch an endpoint from the server, allow overriding of the default content type
+sub fetch_endpoint {
+    my $http = HTTP::Tiny->new();
+    my ($server, $extension, $content_type) = @_;
+    $content_type ||= 'application/json';
+    my $response = $http->get($server.$extension, { headers => { 'Accept' => $content_type } });
+    die "Error: ", $response->{status}, "\n" unless $response->{success};
+    if($content_type eq 'application/json') {
+        return decode_json($response->{content});
+    } else {
+        return $response->{content};
+    }
+}
+
+```
+
+POST helper function
 
 
 
