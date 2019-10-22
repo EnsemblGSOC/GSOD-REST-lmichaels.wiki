@@ -316,9 +316,9 @@ At a high level, you:
 
 * Decode responses
 
-**First step**: Take a look at [this presentation](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/Standard_Ensembl_REST_API_Presentation.pdf), which walks you through the basics of request, error, and response syntaxes for each language.
+**First step**: Make sure you understand how to set request variables, handle errors, and decode responses in either Python, Perl, or R.
 
-**Moving on**: Now that you understand the basics of request variables, error handling, and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
+**Moving on**: Assuming that you understand the basics of request variables, error handling, and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
 
 ### Python helper functions
 
