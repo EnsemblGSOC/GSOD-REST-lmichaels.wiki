@@ -22,4 +22,20 @@ pprint (r)
 
 ```
 
+## Making a Request – R
+
+Make a string of the server (you will use this multiple times).
+
+Make another string of the extension with all the parameters.
+
+```
+
+library(httr)
+library(jsonlite)
+server <- "http://rest.ensembl.org"
+ext <- "/lookup/id/ENSG00000157764"
+r <- GET(paste(server, ext, sep = ""), accept("application/json"))
+r
+
+```
 
