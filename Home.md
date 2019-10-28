@@ -316,7 +316,7 @@ At a high level, you:
 
 * Decode responses
 
-**First step**: Make sure you understand how to [meet language dependencies](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Language-dependencies), set request variables, handle errors, and decode responses in either Python, Perl, or R.
+**First step**: Make sure you understand how to [meet language dependencies](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-language-dependencies), set request variables, handle errors, and decode responses in either Python, Perl, or R.
 
 **Moving on**: Assuming that you understand the basics of request variables, error handling, and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
 
