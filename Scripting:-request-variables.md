@@ -15,7 +15,7 @@ Make another string of the extension with all the parameters.
 ```
 
 import requests, sys
-server = "http://rest.ensembl.org"
+server = "https://rest.ensembl.org"
 ext = "/lookup/id/ENSG00000157764?expand=1"
 r = requests.get(server+ext, headers={ "Accept" : "application/json"})
 pprint (r)
@@ -32,10 +32,30 @@ Make another string of the extension with all the parameters.
 
 library(httr)
 library(jsonlite)
-server <- "http://rest.ensembl.org"
-ext <- "/lookup/id/ENSG00000157764"
+server <- "https://rest.ensembl.org"
+ext <- "/lookup/id/ENSG00000157764?expand=1"
 r <- GET(paste(server, ext, sep = ""), accept("application/json"))
 r
 
 ```
+
+## Making a Request – Perl
+
+Make a string of the server (you will use this multiple times).
+
+Make another string of the extension with all the parameters.
+
+```
+
+use HTTP::Tiny;
+use JSON;
+my $http = HTTP::Tiny->new();
+my $server = "https://rest.ensembl.org";
+my $ext = "/lookup/id/ENSG00000157764?expand=1";
+my $headers = { 'Accept' => 'application/json' };
+my $r = $http->get($server.$ext, {headers => $headers});
+print $r;
+
+```
+
 
