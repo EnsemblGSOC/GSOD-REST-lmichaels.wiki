@@ -34,3 +34,22 @@ stop_for_status(r)
 ```
 
 Check the response code returned by the server.
+
+## Error Handling – Perl
+
+You should never assume that your request has worked.
+
+```
+
+use HTTP::Tiny;
+use JSON;
+my $http = HTTP::Tiny->new();
+my $server = "http://rest.ensembl.org";
+my $ext = "/lookup/id/ENSG00000157764";
+my $headers = { 'Content-Type' => 'application/json' };
+my $r = $http->get($server.$ext, {headers => $headers});
+die $r->{status}, "\n" unless $r->{success};
+
+```
+
+Check the response code returned by the server.
