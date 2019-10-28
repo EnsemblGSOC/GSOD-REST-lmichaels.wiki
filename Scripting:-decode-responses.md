@@ -14,6 +14,50 @@ This page lists how you specify output formats:
 
 https://github.com/Ensembl/ensembl-rest/wiki/Output-formats
 
-## Examples
+## Decoding examples
 
-Here are some examples in Python, Perl, and R.
+Here are some decoding examples in Python, Perl, and R.
+
+### Decoding the Response – Python
+
+In most cases you will be using JSON formatted responses.
+
+Most languages have JSON parsers that return the data as a structure.
+
+In Python, pretty print (`pprint`) will give you a more human readable format.
+
+```
+
+decoded = r.json()
+pprint (decoded)
+
+```
+
+### Decoding the Response – R
+
+In most cases you will be using JSON formatted responses.
+
+Most languages have JSON parsers that return the data as a structure.
+
+In R prettify will give you a more human readable format.
+
+```
+
+decoded = content(r, "text")
+prettify (decoded)
+
+```
+### Decoding the Response – Perl
+
+In most cases you will be using JSON formatted responses.
+
+Most languages have JSON parsers that return the data as a structure.
+
+In Perl `Data::dumper` (dumper) will give you a more human readable format.
+
+```
+
+my $decoded = Dumper decode_json($r->{content});
+print $decoded;
+
+```
