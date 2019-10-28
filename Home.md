@@ -12,6 +12,8 @@
 
 [Create Ensembl scripts](#create-ensembl-scripts)
 
+[If you need more help](#if-you-need-more-help)
+
 
 ## Introduction
 
@@ -440,3 +442,7 @@ fetch_endpoint_POST <- function(server, request, content_type){
     }
 }
 ```
+
+## If you need more help
+
+
