@@ -445,4 +445,12 @@ fetch_endpoint_POST <- function(server, request, content_type){
 
 ## If you need more help
 
+General help desk:
+
+https://www.ensembl.org/Help/Contact
+
+More specific API help from the developer mailing list:
+
+http://www.ensembl.org/info/about/contact/index.html
+
 
