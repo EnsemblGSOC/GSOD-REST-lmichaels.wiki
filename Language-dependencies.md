@@ -2,7 +2,7 @@ Before writing Ensembl scripts in Python, Perl, or R, make sure you have the fol
 
 ## Python modules
 
-To make requests in Python, you need the `requests`package: https://pypi.org/project/requests/.
+To make requests in Python, you need the `requests` package: https://pypi.org/project/requests/.
 
 To decode JSON, you need the `json` package: this should ship with standard Python installations.
 
@@ -30,5 +30,18 @@ library(jsonlite)
 
 ```
 
+## Perl Modules
 
+To make requests in Perl, you need the `HTTP:Tiny` module: this should ship with standard Perl installations.
+
+To decode JSON, you need the JSON package: https://metacpan.org/pod/JSON. 
+
+To print JSON in an easy to read way, you need `Data::Dumper` : this should ship with standard Perl installations.
+
+```
+use Data::Dumper;
+use HTTP::Tiny;
+use JSON;
+
+```
 
