@@ -320,7 +320,7 @@ At a high level, you:
 
 **First step**: Make sure you understand how to [meet language dependencies](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-language-dependencies), [set request variables](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-request-variables), [handle errors](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-error-handling), and [decode responses](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-decode-responses) in either Python, Perl, or R.
 
-**Moving on**: Assuming that you understand the basics of request variables, error handling, and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
+**Moving on**: Assuming that you understand the basics of dependencies, request variables, error handling, and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
 
 ### Python helper functions
 
