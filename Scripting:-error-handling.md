@@ -7,7 +7,7 @@ You should never assume that your request has worked.
 ```
 
 import requests, sys
-server = "http://rest.ensembl.org"
+server = "https://rest.ensembl.org"
 ext = "/lookup/id/ENSG00000157764?expand=1"
 r = requests.get(server+ext, headers={ "Accept" : "application/json"})
 if not r.ok:
@@ -25,7 +25,7 @@ You should never assume that your request has worked.
 
 library(httr)
 library(jsonlite)
-server <- "http://rest.ensembl.org"
+server <- "https://rest.ensembl.org"
 ext <- "/lookup/id/ENSG00000157764"
 r <- GET(paste(server, ext, sep = ""), content_type("application/json"))
 r
@@ -44,7 +44,7 @@ You should never assume that your request has worked.
 use HTTP::Tiny;
 use JSON;
 my $http = HTTP::Tiny->new();
-my $server = "http://rest.ensembl.org";
+my $server = "https://rest.ensembl.org";
 my $ext = "/lookup/id/ENSG00000157764";
 my $headers = { 'Content-Type' => 'application/json' };
 my $r = $http->get($server.$ext, {headers => $headers});
