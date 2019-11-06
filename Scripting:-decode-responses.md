@@ -16,7 +16,7 @@ https://github.com/Ensembl/ensembl-rest/wiki/Output-formats
 
 ## Decoding examples
 
-Here are some decoding examples in Python, Perl, and R.
+Here are some decoding examples in Python, Perl and R.
 
 ### Decoding the Response – Python
 
