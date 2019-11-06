@@ -1,6 +1,6 @@
 Before writing Ensembl scripts in Python, Perl, or R, make sure you have the following dependencies for your chosen language:
 
-## Python modules
+## Python Modules
 
 To make requests in Python, you need the `requests` package: https://pypi.org/project/requests/.
 
