@@ -14,7 +14,7 @@ This page lists how you specify output formats:
 
 https://github.com/Ensembl/ensembl-rest/wiki/Output-formats
 
-## Decoding examples
+## Decoding Examples
 
 Here are some decoding examples in Python, Perl and R.
 
