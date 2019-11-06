@@ -18,11 +18,11 @@ https://github.com/Ensembl/ensembl-rest/wiki/Output-formats
 
 Here are some decoding examples in Python, Perl and R.
 
-### Decoding the Response – Python
-
-In most cases you will be using JSON formatted responses.
+In most cases you will be using [JSON](https://techterms.com/definition/json) formatted responses.
 
 Most languages have JSON parsers that return the data as a structure.
+
+### Decode the Response – Python
 
 In Python, pretty print (`pprint`) will give you a more human readable format.
 
@@ -33,11 +33,7 @@ pprint (decoded)
 
 ```
 
-### Decoding the Response – R
-
-In most cases you will be using JSON formatted responses.
-
-Most languages have JSON parsers that return the data as a structure.
+### Decode the Response – R
 
 In R prettify will give you a more human readable format.
 
@@ -47,11 +43,7 @@ decoded = content(r, "text")
 prettify (decoded)
 
 ```
-### Decoding the Response – Perl
-
-In most cases you will be using JSON formatted responses.
-
-Most languages have JSON parsers that return the data as a structure.
+### Decode the Response – Perl
 
 In Perl `Data::dumper` (dumper) will give you a more human readable format.
 
