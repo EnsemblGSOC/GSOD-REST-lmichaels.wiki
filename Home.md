@@ -1,18 +1,18 @@
-# Getting started with the Ensembl REST API
+# Getting Started with the Ensembl REST API
 
 [Introduction](#introduction)
 
 [Authentication](#authentication)
 
-[A quick example](#a-quick-example)
+[A Quick Example](#a-quick-example)
 
-[How URLs are structured](#how-urls-are-structured)
+[How URLs are Structured](#how-urls-are-structured)
 
-[Additional training resources](#additional-training-resources)
+[Additional Training Resources](#additional-training-resources)
 
-[Create Ensembl scripts](#create-ensembl-scripts)
+[Create Ensembl Scripts](#create-ensembl-scripts)
 
-[If you need more help](#if-you-need-more-help)
+[If You Need More Help](#if-you-need-more-help)
 
 
 ## Introduction
@@ -42,7 +42,7 @@ The Ensembl REST API uses only the GET and POST methods. It uses the GET method 
 
 The Ensembl REST API does not require authentication.
 
-## A quick example
+## A Quick Example
 
 First, **test your connection**:
 
@@ -218,7 +218,7 @@ print(repr(decoded))
 **Additional endpoints**. Here is the [complete reference listing for all the Ensembl REST API endpoints](https://rest.ensembl.org/).
 
 
-## How URLs are structured
+## How URLs are Structured
 
 An Ensembl REST URL has three main parts:
 
@@ -260,9 +260,9 @@ $ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1'
 
 **Message** parameters (also known as request body parameters) are typically used in POST operations. Depending on the language, they are sometimes preceded by the `-d` argument. In the Ensembl REST API, they often include an array of values.
 
-### URL structure examples ###
+### URL Structure Examples ###
 
-#### GET example with one optional parameter ####
+#### GET Example with One Optional Parameter ####
 
 Continuing with the simple `GET lookup/id/:id` example, first take a look at the [API reference documentation](https://rest.ensembl.org/documentation/info/lookup) for this operation:
 
@@ -287,7 +287,7 @@ $ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1' -H 'Content
 ``` 
 ![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_11.png)
 
-#### POST example with MESSAGE parameters ####
+#### POST Example with MESSAGE Parameters ####
 
 Now consider the `POST vep/:species/id` endpoint. This operation fetches variant consequences for multiple IDs. You provide these IDs in MESSAGE parameters.
 
@@ -302,11 +302,11 @@ Take a look at the [reference API doc](https://rest.ensembl.org/documentation/in
   In this case, the IDs are `rs56116432` and `COSM476`.
 
 
-## Additional training resources
+## Additional Training Resources
 
 Ensembl provides [a training course](https://www.ebi.ac.uk/training/online/course/ensembl-rest-api) that uses Jupyter Notebooks hosted by Microsoft Azure to walk you through the APIs and practise writing scripts to access Ensembl data.
 
-## Create Ensembl scripts
+## Create Ensembl Scripts
 
 This section provides background information and examples on how to create useful Python, Perl and R scripts to access the Ensembl database.
 
@@ -322,7 +322,7 @@ At a high level, you:
 
 **Moving on**: Assuming that you understand the basics of dependencies, request variables, error handling and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
 
-### Python helper functions
+### Python Helper Functions
 
 GET helper function
 
@@ -361,7 +361,7 @@ def fetch_endpoint_POST(server, request, data, content_type='application/json'):
         return r.text
 ```
 
-### Perl helper functions
+### Perl Helper Functions
 
 GET helper function
 
@@ -401,7 +401,7 @@ sub fetch_endpoint_POST {
 
 ```
 
-### R helper functions
+### R Helper Functions
 
 GET helper function
 
@@ -443,7 +443,7 @@ fetch_endpoint_POST <- function(server, request, content_type){
 }
 ```
 
-## If you need more help
+## If You Need More Help
 
 Write to the Ensembl helpdesk or join the developer (dev) mailing list:
 
