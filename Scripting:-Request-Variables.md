@@ -6,11 +6,13 @@ https://rest.ensembl.org/lookup/id/ENSG00000157764?content-type=application/json
 
 ```
 
-## Making a Request – Python
+For each language, start by making the following two strings:
 
-Make a string of the server (you will use this multiple times).
+* Make a string of the server (you will use this multiple times).
 
-Make another string of the extension with all the parameters.
+* Make another string of the extension with all the parameters.
+
+## Make a Request – Python
 
 ```
 
@@ -22,11 +24,7 @@ pprint (r)
 
 ```
 
-## Making a Request – R
-
-Make a string of the server (you will use this multiple times).
-
-Make another string of the extension with all the parameters.
+## Make a Request – R
 
 ```
 
@@ -39,11 +37,7 @@ r
 
 ```
 
-## Making a Request – Perl
-
-Make a string of the server (you will use this multiple times).
-
-Make another string of the extension with all the parameters.
+## Make a Request – Perl
 
 ```
 
