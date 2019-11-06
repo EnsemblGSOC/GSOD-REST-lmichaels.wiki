@@ -27,7 +27,7 @@ This API lets you:
 
 The Ensembl REST API offers a stable service that is versioned with archives. It is read only, limited by network latency and does not cover our complete database. (For additional API access to the Ensembl database, you can use the [Ensembl Perl API](https://www.ensembl.org/info/docs/api/index.html).)
 
-**About REST APIs**. [REST APIs](https://technologyadvice.com/blog/information-technology/how-to-use-an-api/) use the HTTP protocol to perform request-and-response interactions between clients and servers (for example, your computer requests a resource, and an API server responds to the request). The client making the request for the resource and the API server providing the response can use any programming language or platform — it doesn’t matter because the message request and response are made through a common HTTP web protocol.
+**About REST APIs**. [REST APIs](https://technologyadvice.com/blog/information-technology/how-to-use-an-api/) use the HTTP protocol to perform request-and-response interactions between clients and servers (for example, your computer requests a resource and an API server responds to the request). The client making the request for the resource and the API server providing the response can use any programming language or platform — it doesn’t matter because the message request and response are made through a common HTTP web protocol.
 
 REST APIs focus on resources (that is, things, rather than actions) and ways to access the resources. Resources are typically different types of information. You access the resources through URLs (Uniform Resource Locators), just like going to a URL in your browser retrieves an information resource. The URLs are accompanied by a method that specifies how you want to interact with the resource.
 
@@ -78,7 +78,7 @@ The syntax for this is:
 
 The one required `id` parameter is the Ensembl-generated stable ID. 
 
-Ensembl assigns [stable IDs](https://www.ensembl.org/info/genome/stable_ids/index.html) to features (such as genes, transcripts, and proteins) to unambiguously identify these features in the Ensembl database. Although feature names can change, stable IDs continue to refer to the same genomic features.
+Ensembl assigns [stable IDs](https://www.ensembl.org/info/genome/stable_ids/index.html) to features (such as genes, transcripts and proteins) to unambiguously identify these features in the Ensembl database. Although feature names can change, stable IDs continue to refer to the same genomic features.
 
 If you don't know the stable ID of the feature you are interested in, you can use the [search box on the main Ensembl website](https:www.ensembl.org).
 
@@ -308,7 +308,7 @@ Ensembl provides [a training course](https://www.ebi.ac.uk/training/online/cours
 
 ## Create Ensembl scripts
 
-This section provides background information and examples on how to create useful Python, Perl, and R scripts to access the Ensembl database.
+This section provides background information and examples on how to create useful Python, Perl and R scripts to access the Ensembl database.
 
 At a high level, you:
 
@@ -318,9 +318,9 @@ At a high level, you:
 
 * Decode responses
 
-**First step**: Make sure you understand how to [meet language dependencies](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-language-dependencies), [set request variables](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-request-variables), [handle errors](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-error-handling), and [decode responses](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-decode-responses) in either Python, Perl, or R.
+**First step**: Make sure you understand how to [meet language dependencies](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-language-dependencies), [set request variables](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-request-variables), [handle errors](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-error-handling) and [decode responses](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/wiki/Scripting:-decode-responses) in either Python, Perl, or R.
 
-**Moving on**: Assuming that you understand the basics of dependencies, request variables, error handling, and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
+**Moving on**: Assuming that you understand the basics of dependencies, request variables, error handling and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
 
 ### Python helper functions
 
