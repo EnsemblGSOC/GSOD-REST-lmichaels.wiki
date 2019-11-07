@@ -466,9 +466,11 @@ fetch_endpoint_POST <- function(server, request, content_type){
 
 > **How to fix it:** Use the Ensembl stable ID, e.g. `https://rest.ensembl.org/lookup/id/ENSG00000157764?content-type=application/json`
 
+**Problem: I get an error like '400 Bad Request' or an error like '{"error":"Variation?include_pubmed_id=1 is not a valid object type, valid types are: Gene, QTL, RegulatoryFeature, StructuralVariation, SupportingStructuralVariation, Variation"}'**
 
+> **Possible Reason:"" Incorrect use of ';' and '?', e.g. `https://rest.ensembl.org/phenotype/region/homo_sapiens/9:22125500-22136000?feature_type=Variation?include_pubmed_id=1;content-type=application/json`
 
-
+> **How to fix it:** Separate optional parameters by ';', e.g. `https://rest.ensembl.org/phenotype/region/homo_sapiens/9:22125500-22136000?feature_type=Variation;include_pubmed_id=1;content-type=application/json`
 
 ## If You Need More Help
 
