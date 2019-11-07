@@ -12,6 +12,8 @@
 
 [Create Ensembl Scripts](#create-ensembl-scripts)
 
+[Troubleshooting](#troubleshooting)
+
 [If You Need More Help](#if-you-need-more-help)
 
 
@@ -442,6 +444,20 @@ fetch_endpoint_POST <- function(server, request, content_type){
     }
 }
 ```
+
+## Troubleshooting
+
+**Problem: I get a ‘200’ HTTP status code, but no data**
+
+> **Possible Reason:** A mis-spelt parameter, e.g. `https://rest.ensembl.org/info/analysis/homo_sapien?content-type=application/json`
+
+> **How to fix it:** Correct the spelling, e.g.
+`https://rest.ensembl.org/info/analysis/homo_sapiens?content-type=application/json`
+
+> For example, to get the Ensembl stable ID of the HGNC gene symbol *ABCA1*: 
+
+
+what it is
 
 ## If You Need More Help
 
