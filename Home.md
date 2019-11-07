@@ -454,10 +454,13 @@ fetch_endpoint_POST <- function(server, request, content_type){
 > **How to fix it:** Correct the spelling, e.g.
 `https://rest.ensembl.org/info/analysis/homo_sapiens?content-type=application/json`
 
-> For example, to get the Ensembl stable ID of the HGNC gene symbol *ABCA1*: 
+**Problem: I get an error: 'ERROR 404: Not Found' with wget or '{"error":"page not found. Please check your uri and refer to our documentation https://rest.ensembl.org/"}' in the browser**
+
+> **Possible Reason:** A mis-spelt URL, e.g. `https://rest.ensembl.org/inf/analysis/homo_sapiens?content-type=application/json`
+
+> **How to fix it:** Correct the spelling, e.g. `https://rest.ensembl.org/info/analysis/homo_sapiens?content-type=application/json`
 
 
-what it is
 
 ## If You Need More Help
 
