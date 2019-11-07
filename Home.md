@@ -460,6 +460,14 @@ fetch_endpoint_POST <- function(server, request, content_type){
 
 > **How to fix it:** Correct the spelling, e.g. `https://rest.ensembl.org/info/analysis/homo_sapiens?content-type=application/json`
 
+**Problem: I get an error: '400 Bad Request' with wget or '{"error":"ID 'BRAF' not found"}' in the browser**
+
+> **Possible Reason:** Gene symbol used for an endpoint that needs an Ensembl stable ID, e.g. `https://rest.ensembl.org/lookup/id/BRAF?content-type=application/json`
+
+> **How to fix it:** Use the Ensembl stable ID, e.g. `https://rest.ensembl.org/lookup/id/ENSG00000157764?content-type=application/json`
+
+
+
 
 
 ## If You Need More Help
