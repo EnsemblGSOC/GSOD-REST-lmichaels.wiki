@@ -8,13 +8,14 @@
 
 [How URLs are Structured](#how-urls-are-structured)
 
-[Additional Training Resources](#additional-training-resources)
-
 [Create Ensembl Scripts](#create-ensembl-scripts)
 
 [Troubleshooting](#troubleshooting)
 
 [If You Need More Help](#if-you-need-more-help)
+
+[Additional Training Resources](#additional-training-resources)
+
 
 
 ## Introduction
