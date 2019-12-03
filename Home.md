@@ -100,7 +100,7 @@ If you don't know the stable ID of the feature you are interested in, you can us
 
 > The page's heading lists the gene symbol *ABCA1* followed by the Ensembl stable ID, which is `ENSG00000165029`
 
-Pass in the stable ID to get the lookup results -- just type this into your browser:
+Add in the stable ID to get the lookup results -- just type this into your browser:
 
 https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1;content-type=application/json
 
