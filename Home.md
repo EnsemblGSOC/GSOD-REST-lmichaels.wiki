@@ -27,6 +27,8 @@ This API lets you:
 
 * Analyse variation data through the Linkage Disequilibrium (LD), Transcript Haplotypes and Variant Effect Predictor (VEP) endpoints.
 
+* Convert co-ordinates from one assembly to another.
+
 The Ensembl REST API offers a stable service that is versioned with archives. It is read only, limited by network latency and does not cover our complete database. (For additional API access to the Ensembl database, you can use the [Ensembl Perl API](https://www.ensembl.org/info/docs/api/index.html).)
 
 **About REST APIs**. [REST APIs](https://technologyadvice.com/blog/information-technology/how-to-use-an-api/) use the HTTP protocol to perform request-and-response interactions between clients and servers (for example, your computer requests a resource and an API server responds to the request). The client making the request for the resource and the API server providing the response can use any programming language or platform — it doesn’t matter because the message request and response are made through a common HTTP web protocol.
@@ -34,7 +36,7 @@ The Ensembl REST API offers a stable service that is versioned with archives. It
 REST APIs focus on resources (that is, things, rather than actions) and ways to access the resources. Resources are typically different types of information. You access the resources through URLs (Uniform Resource Locators), just like going to a URL in your browser retrieves an information resource. The URLs are accompanied by a method that specifies how you want to interact with the resource.
 
 * A GET method retrieves a resource.
-* A POST method creates a resource.
+* A POST method posts information, such as a list of IDs, to the server. It allows you to run a query with multiple inputs at once.
 * A PUT method updates an existing resource.
 * A DELETE method removes a resource. 
 
