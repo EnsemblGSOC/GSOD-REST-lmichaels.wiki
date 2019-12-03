@@ -60,7 +60,7 @@ That means that everything is working properly.
 
 **Do two simple lookups:**
 
-** Lookup 1 **
+Lookup 1:
 
 First, find information for a symbol in a linked external database, using the syntax:
 
@@ -72,7 +72,7 @@ For example, using the species `homo_sapiens` and gene symbol *BRCA2*, you can u
 
 `curl 'https://rest.ensembl.org/lookup/symbol/homo_sapiens/BRCA2?expand=1' -H 'Content-type:application/json'`
 
-** Lookup 2 **
+Lookup 2:
 
 Now, dive a bit deeper into Ensembl resources by using the Ensembl stable ID to find the species and database for a single identifier, for example, a gene, transcript, or protein.
 
