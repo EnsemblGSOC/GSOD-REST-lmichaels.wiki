@@ -307,10 +307,6 @@ Take a look at the [reference API doc](https://rest.ensembl.org/documentation/in
   In this case, the IDs are `rs56116432` and `COSM476`.
 
 
-## Additional Training Resources
-
-Ensembl provides [a training course](https://www.ebi.ac.uk/training/online/course/ensembl-rest-api) that uses Jupyter Notebooks hosted by Microsoft Azure to walk you through the APIs and practise writing scripts to access Ensembl data.
-
 ## Create Ensembl Scripts
 
 This section provides background information and examples on how to create useful Python, Perl and R scripts to access the Ensembl database.
@@ -480,5 +476,10 @@ fetch_endpoint_POST <- function(server, request, content_type){
 Write to the Ensembl helpdesk or join the developer (dev) mailing list:
 
 http://www.ensembl.org/info/about/contact/index.html
+
+
+## Additional Training Resources
+
+Ensembl provides [a training course](https://www.ebi.ac.uk/training/online/course/ensembl-rest-api) that uses Jupyter Notebooks hosted by Microsoft Azure to walk you through the APIs and practise writing scripts to access Ensembl data.
 
 
